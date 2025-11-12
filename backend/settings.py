@@ -16,7 +16,7 @@ INSTALLED_APPS = [
 	"django.contrib.staticfiles",
 	"corsheaders",
 	"rest_framework",
-	"customers",
+	"backend.customers",
 ]
 
 MIDDLEWARE = [

@@ -96,7 +96,7 @@ If you change the backend port, make sure to update the frontend configuration s
 
 ### Improvements
 - form can be managed by third party form to simplify the code
-- design system is used
+- design system. less tailwind verbosity
 - e2e tests
 - clarify validation logic
 - allow edit of offer? perhaps changing of the status of the offer? acceted | rejected | ammended
